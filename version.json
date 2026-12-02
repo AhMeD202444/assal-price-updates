@@ -2,7 +2,7 @@
   "versionCode": 29000340,
   "versionName": "2.3",
   "apkUrl": "https://github.com/AhMeD202444/assal-price-updates/releases/download/v2.3-build-29000340/app-release.apk",
-  "forceUpdate": true,
+  "forceUpdate": false,
   "title": "تحديث عسل 2.3 ✨",
   "message": "• تحسينات في الأداء واستقرار تطبيق عسل."
 }
